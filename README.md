@@ -45,7 +45,8 @@ Handles actual settlement. SoftAgent never holds keys.
 Receipt IDs typically start with `rcpt_`.  
 x402 exact / EIP-3009 patterns are supported via adapters.  
 Typically hosted on Railway.  
-Receipt connection patterns: see [docs/softpay-receipt-patterns.md](./docs/softpay-receipt-patterns.md) and [examples/softpay-receipt-connection.sql](./examples/softpay-receipt-connection.sql)
+Receipt connection patterns: see [docs/softpay-receipt-patterns.md](./docs/softpay-receipt-patterns.md) and [examples/softpay-receipt-connection.sql](./examples/softpay-receipt-connection.sql)  
+ZK (if ever needed): see [docs/zk-placement.md](./docs/zk-placement.md) — optional, does not change core.
 
 Related open-source:
 - [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) — includes a simple demo UI for non-developers
