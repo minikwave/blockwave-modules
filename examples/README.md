@@ -9,4 +9,10 @@ Run events as a TimescaleDB hypertable, with optional pgvector embedding.
 ## softagent-pg-cron.sql
 Scheduled cleanup of old run events and agent memory using pg_cron.
 
+## softagent-decisiontrace-embedding.sql
+DecisionTrace table with optional pgvector embedding for semantic search on past decisions.
+
+## softagent-pgaudit.sql
+Basic pgaudit setup for write/DDL auditing on SoftAgent-style tables.
+
 All examples are independent of SoftAgent core and follow Railway + Aiven only.
