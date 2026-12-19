@@ -16,12 +16,9 @@
 
 ## What you can try today
 
-1. Go to the [x402 Evidence Check](https://github.com/minikwave/x402-evidence-check) repo
-2. Follow the "Try it in your browser" steps
-3. Click **Fill with sample values** to see the form, or paste a real Base transaction
-4. You'll get a clear "Payment confirmed" or "Payment not confirmed"
+See the short list: [Try these 3 things today](./try-today.md).
 
-No account or wallet is required just to run the check.
+No account or wallet is required.
 
 ## Key ideas in plain language
 
