@@ -95,6 +95,30 @@ Tracks credit flows with ledger, receipts, policy, and audit.
 Sealed records and evidence package infrastructure.  
 Archives, seals, and packages records for external verification.
 
+## SoftFin
+Settlement finance OS.  
+Merchant fast settlement, credit/LTV, and capital tools. Pilot stage.
+
+## SoftPool
+Interchain liquidity and price alignment control plane.  
+Observes, simulates, and dry-runs. Does not broadcast. Standalone from PayChain.
+
+## Stamana
+Stablecoin reserve and treasury operations engine.  
+Policy-bound reserve inventory and portion allocation. Chaum is the institutional portal. Live movement defaults off.
+
+## Midgo
+Identity and safe-payment related MVP.  
+Handles identity sessions and trust flows. Optional Soft* integration.
+
+## Starail
+Pre-execution control plane for stablecoin rails.  
+Evaluates policy and eligibility before signing. Returns authorization. Does not sign or custody.
+
+## AEGIS
+Sovereign crypto intelligence workstation (government PoC).  
+Address search, risk signals, investigation graph. Not a production chain-analytics replacement.
+
 ## FairX402 (internal)
 Agentic procurement engine inside SoftAgent.  
 Owns multi-source routing and Evidence Bundle.  
