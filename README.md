@@ -7,6 +7,11 @@ Cognitive execution runtime for AI agents that act with money.
 Flow: Intent → Plan → Policy → Approval → Execute → Verify → DecisionTrace → Recover.  
 Soft* products are optional adapters. SoftAgent works standalone.
 
+**Technology notes**  
+TypeScript monorepo. Postgres for durable Approval / Run / Budget.  
+Verification is a first-class layer (PASSED / FAILED / NEEDS_ATTENTION).  
+Amount is decimal-string. Evidence is public refs only.
+
 Related open-source:
 - [verification-core](https://github.com/minikwave/verification-core)
 - [softagent-examples](https://github.com/minikwave/softagent-examples)
@@ -15,6 +20,11 @@ Related open-source:
 Payment execution layer.  
 Owns payment intent, authorization, execution, receipt, refund, reconciliation.  
 Supports x402 and other rails.
+
+**Technology notes**  
+Handles actual settlement. SoftAgent never holds keys.  
+Receipt IDs typically start with `rcpt_`.  
+x402 exact / EIP-3009 patterns are supported via adapters.
 
 Related open-source:
 - [x402-evidence-check](https://github.com/minikwave/x402-evidence-check)
@@ -31,21 +41,27 @@ Agentic procurement engine inside SoftAgent.
 Owns multi-source routing and Evidence Bundle.  
 Never signs or moves funds. Optional module. Not currently open-sourced.
 
+**Technology notes**  
+Lives in SoftAgent monorepo (`packages/fairx402/*`).  
+PaymentPort is implemented by SoftPay.  
+Evidence Bundle links claims → provider responses → receipt refs.
+
 Related open pattern:
 - [agent-procurement-evidence](https://github.com/minikwave/agent-procurement-evidence)
 
 ## Independent open-source tools
-| Tool | Purpose |
-|------|---------|
-| [verification-core](https://github.com/minikwave/verification-core) | Deterministic PASSED / FAILED / NEEDS_ATTENTION |
-| [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) | On-chain x402 settlement verification |
-| [softagent-examples](https://github.com/minikwave/softagent-examples) | Standalone usage patterns |
-| [payment-evidence-spec](https://github.com/minikwave/payment-evidence-spec) | Minimal evidence schema |
-| [agent-procurement-evidence](https://github.com/minikwave/agent-procurement-evidence) | Multi-source Evidence Bundle pattern |
-| receipt-lab | Policy comparison test suite (existing) |
+| Tool | Purpose | Status |
+|------|---------|--------|
+| [verification-core](https://github.com/minikwave/verification-core) | Deterministic PASSED / FAILED / NEEDS_ATTENTION | Existing, mature |
+| [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) | On-chain x402 settlement verification | New |
+| [softagent-examples](https://github.com/minikwave/softagent-examples) | Standalone usage patterns | New |
+| [payment-evidence-spec](https://github.com/minikwave/payment-evidence-spec) | Minimal evidence schema | New |
+| [agent-procurement-evidence](https://github.com/minikwave/agent-procurement-evidence) | Multi-source Evidence Bundle pattern | New |
+| receipt-lab | Policy comparison test suite | Existing |
 
 ## Shared principles
 - No hard dependency between open-source tools and Soft* core.
 - Evidence is public refs only.
 - Amount is always a string (decimal-string).
 - Payment success ≠ task success.
+- SoftPay executes. SoftAgent decides. Open-source tools verify externally.
