@@ -17,4 +17,6 @@ graph TD
 - Independent tools (like the x402 checker) let anyone verify the money moved.
 - The final note should be understandable by non-developers.
 
-See [For Non-Developers](./for-non-developers.md) and the [UX Writing Guide](./ux-writing-for-non-developers.md).
+Want to see it in action? [Try these 3 things today](./try-today.md).
+
+See also [For Non-Developers](./for-non-developers.md) and the [UX Writing Guide](./ux-writing-for-non-developers.md).
