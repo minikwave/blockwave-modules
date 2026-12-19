@@ -17,10 +17,10 @@ Deployed on Railway.
 Verification is a first-class layer (PASSED / FAILED / NEEDS_ATTENTION).  
 Amount is decimal-string. Evidence is public refs only.  
 Useful Aiven extensions:  
-- pgvector — see [PGVECTOR.md](./PGVECTOR.md), [examples/softagent-pgvector.sql](./examples/softagent-pgvector.sql)  
+- pgvector — see [PGVECTOR.md](./PGVECTOR.md), [examples/softagent-pgvector.sql](./examples/softagent-pgvector.sql), [examples/softagent-decisiontrace-embedding.sql](./examples/softagent-decisiontrace-embedding.sql)  
 - timescaledb — see [examples/softagent-timescale-pgvector.sql](./examples/softagent-timescale-pgvector.sql)  
 - pg_cron — see [examples/softagent-pg-cron.sql](./examples/softagent-pg-cron.sql)  
-- pgaudit
+- pgaudit — see [examples/softagent-pgaudit.sql](./examples/softagent-pgaudit.sql)
 
 Related open-source:
 - [verification-core](https://github.com/minikwave/verification-core)
