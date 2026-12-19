@@ -7,7 +7,7 @@ Agents decide. SoftPay executes. Open-source tools verify.
 **New here?** Start with [For Non-Developers](./docs/for-non-developers.md).  
 Want to try something now? See [Try these 3 things today](./docs/try-today.md).  
 Writing UI text or notes? See the [UX Writing Guide for Non-Developers](./docs/ux-writing-for-non-developers.md).  
-Aligning with BWL Hub SoftBlock? See [softblock-hub-alignment.md](./docs/softblock-hub-alignment.md).
+Aligning with BWL Hub SoftBlock? See [softblock-hub-alignment.md](./docs/softblock-hub-alignment.md) and [softblock-product-blurbs.md](./docs/softblock-product-blurbs.md).
 
 ## Infrastructure
 Only **Railway** (apps / workers) and **Aiven** (managed data) are used.  
@@ -16,7 +16,8 @@ See [INFRASTRUCTURE.md](./INFRASTRUCTURE.md), [AIVEN.md](./AIVEN.md), and [PGVEC
 ## SoftAgent
 Cognitive execution runtime for AI agents that act with money.  
 Flow: Intent → Plan → Policy → Approval → Execute → Verify → DecisionTrace → Recover.  
-Soft* products are optional adapters. SoftAgent works standalone.
+Soft* products are optional adapters. SoftAgent works standalone.  
+Not a wallet or payment processor.
 
 **Technology notes**  
 TypeScript monorepo. Postgres (Aiven) for durable Approval / Run / Budget.  
@@ -37,9 +38,9 @@ Related open-source:
 - [softagent-examples](https://github.com/minikwave/softagent-examples)
 
 ## SoftPay
-Payment execution layer.  
+Multi-rail payment execution runtime.  
 Owns payment intent, authorization, execution, receipt, refund, reconciliation.  
-Supports x402 and other rails.
+Does not replace SoftPG, SoftLedger, or SoftRouter.
 
 **Technology notes**  
 Handles actual settlement. SoftAgent never holds keys.  
@@ -53,16 +54,29 @@ Related open-source:
 - [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) — includes a simple demo UI for non-developers
 
 ## SoftPG
-Agentic credit gateway / seller-side billing (PaymentIntent).  
-Optional adapter for SoftAgent.
+Agentic commerce and billing gateway.  
+Turns agent actions into authorized, billable events and receipts.  
+Optional adapter for SoftAgent. Not a PG/PSP.
 
 ## SoftLedger
-Distinct product for matching transaction and settlement records and tracing discrepancies.  
-Receipt system of record. Asynchronous long-term proof. Optional and independent of SoftPay execution.
+Programmable ledger, proof, and reconciliation engine/SDK.  
+Turns events into auditable journal state and reconcilable truth.  
+Separate from PayChain. Chain-optional. Independent of SoftPay execution.
 
 ## SoftMint
-Distinct product for digital-money issuance requests, approvals, and reserve operations.  
+Digital money operations control plane.  
+Issuance/redemption requests, reserve, collateral, approvals, and reconciliation.  
 IEUM is a collaboration / application case, not SoftMint itself.
+
+## SoftRouter
+Financial routing engine.  
+Computes optimal asset/chain/venue/settlement path and produces an execution plan.  
+Does not broadcast or sign. Hands off to an executor (SoftPay, OnPay, NEXPORT, etc.).
+
+## NEXPORT
+Wallet and account infrastructure (sandbox/PoC stage).  
+Account operations, device approval, and operational ledger.  
+Not a production custodial wallet or settlement system.
 
 ## FairX402 (internal)
 Agentic procurement engine inside SoftAgent.  
@@ -93,4 +107,5 @@ Related open pattern:
 - Amount is always a string (decimal-string).
 - Payment success ≠ task success.
 - SoftPay executes. SoftAgent decides. Open-source tools verify externally.
+- Public API, public IDs, signed webhooks, idempotency keys only. No shared databases.
 - Infrastructure: Railway + Aiven only.
