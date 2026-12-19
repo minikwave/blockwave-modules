@@ -1,28 +1,44 @@
-# Writing Clear Decision Notes
+# DecisionTrace Narratives (Plain Language)
 
-When an agent finishes a task, it can leave a short note.  
-Write it so a non-developer can understand what happened.
+Examples of short notes an operator or non-developer can read after an agent run.
 
-## Good examples
+These are additive templates. They do not change SoftAgent core.
 
-- "Paid 0.005 USDC. The service confirmed it received the payment."
-- "Payment went through, but the service did not reply. Someone should check."
-- "The amount was different from what was approved. Payment stopped."
-- "Waiting for a person to approve this payment."
+## Successful payment
 
-## Status words to use
+> Paid 0.005 USDC for API access.  
+> Approval was required and received.  
+> Receipt saved. Anyone can check the public reference later.
 
-| Status | What it means for a person |
-|--------|----------------------------|
-| PASSED | Everything checked out. |
-| FAILED | Something important did not match. Stopped. |
-| NEEDS_ATTENTION | Payment may have worked, but a person should look. |
+## Waiting (indeterminate)
 
-## Tips
+> Payment status is not confirmed yet.  
+> We will check the provider before deciding.  
+> Do not treat this as a failure and do not start a second payment.
 
-- Say what happened in one or two sentences.
-- Mention the amount if it matters.
-- Avoid internal codes unless you also explain them.
-- If action is needed, say who should do what.
+## Needs attention
 
-See also the full [UX Writing Guide](./ux-writing-for-non-developers.md).
+> Something needs a look.  
+> The payment may have been submitted but we are not sure of the final result.  
+> Next step: look up the status, then recover or cancel according to the result.
+
+## Failed safely
+
+> The payment was prepared but verification failed.  
+> Authorization was released. No money was captured.  
+> The task did not complete.
+
+## Policy stopped it
+
+> The agent wanted to pay, but the policy or approval limit was exceeded.  
+> No payment was made.
+
+## How to use
+
+- Put the matching short note in the DecisionTrace or console timeline.
+- Keep the public receipt ID or transaction hash so others can verify independently.
+- Never say "payment succeeded" if the status is still indeterminate.
+
+See also:
+- [ux-writing-for-non-developers.md](./ux-writing-for-non-developers.md)
+- [for-non-developers.md](./for-non-developers.md)
