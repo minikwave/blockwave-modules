@@ -67,6 +67,38 @@ Sealed records and evidence package infrastructure.
 Archives important records, seals them, and creates evidence packages for external verification.  
 Supports offline verification of customer-owned files without upload.
 
+## SoftFin
+Settlement Finance OS.  
+Merchant fast settlement, credit/LTV, liquidity/capital tools, and proof.  
+Pilot stage. Independent of core payment execution.
+
+## SoftPool
+Interchain Liquidity & Price Alignment Control Plane.  
+Observes, simulates, checks policy, and dry-runs liquidity and routes.  
+Does not broadcast. Standalone from PayChain/PayPool (those are optional consumers).
+
+## Stamana
+Stablecoin Reserve & Treasury Operations Engine.  
+Policy-bound reserve inventory, coverage, portion allocation, approvals, and evidence.  
+Chaum is the institutional portal powered by Stamana.  
+Live fund movement defaults off.
+
+## Midgo
+Identity and safe-payment related MVP (OpenDID based).  
+Handles identity sessions and trust-related flows.  
+Optional integration with other Soft* products.
+
+## Starail
+Independent pre-execution control plane for stablecoin and programmable-money rails.  
+Evaluates policy, compliance, risk, and rail eligibility before signing.  
+Returns an execution authorization. Does not sign or custody funds.  
+Soft* products are optional reference integrations.
+
+## AEGIS
+Sovereign crypto intelligence workstation (government PoC/demo).  
+Address search, risk signals, investigation graph, case workspace.  
+Not a production Chainalysis/TRM replacement at MVP stage.
+
 ## Shared connection rules
 - Public API only
 - Public IDs only
