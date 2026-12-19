@@ -7,7 +7,7 @@ Agents decide. SoftPay executes. Open-source tools verify.
 **New here?** Start with [For Non-Developers](./docs/for-non-developers.md).  
 Want to try something now? See [Try these 3 things today](./docs/try-today.md) or the [Real-Use Checklist](./docs/real-use-checklist.md).  
 Writing UI text or notes? See the [UX Writing Guide for Non-Developers](./docs/ux-writing-for-non-developers.md).  
-Aligning with BWL Hub SoftBlock? See [softblock-hub-alignment.md](./docs/softblock-hub-alignment.md), [softblock-product-blurbs.md](./docs/softblock-product-blurbs.md), [softblock-flow-notes.md](./docs/softblock-flow-notes.md), and [softblock-p0-priorities.md](./docs/softblock-p0-priorities.md).
+Aligning with BWL Hub SoftBlock? See [softblock-hub-alignment.md](./docs/softblock-hub-alignment.md), [softblock-product-blurbs.md](./docs/softblock-product-blurbs.md), [softblock-flow-notes.md](./docs/softblock-flow-notes.md), [softblock-p0-priorities.md](./docs/softblock-p0-priorities.md), and [private-core-safe-reinforcement.md](./docs/private-core-safe-reinforcement.md).
 
 ## Infrastructure
 Only **Railway** (apps / workers) and **Aiven** (managed data) are used.  
