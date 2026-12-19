@@ -40,7 +40,7 @@ Related open-source:
 ## SoftPay
 Multi-rail payment execution runtime.  
 Owns payment intent, authorization, execution, receipt, refund, reconciliation.  
-Does not replace SoftPG, SoftLedger, or SoftRouter.
+Does not replace SoftPG, SoftLedger, SoftRouter, or OnPay.
 
 **Technology notes**  
 Handles actual settlement. SoftAgent never holds keys.  
@@ -118,6 +118,16 @@ Evaluates policy and eligibility before signing. Returns authorization. Does not
 ## AEGIS
 Sovereign crypto intelligence workstation (government PoC).  
 Address search, risk signals, investigation graph. Not a production chain-analytics replacement.
+
+## OnPay
+Independent payment execution and merchant operations platform.  
+Checkout, execution, refunds, settlement, and reconciliation across providers.  
+Works standalone for merchant payments. SoftPay / SoftPG / SoftAgent are optional.
+
+## SoftAccess
+Agent access and spend surface.  
+External-facing controls for agent access and spend.  
+Connects via public API. Does not replace SoftPay or SoftPG.
 
 ## FairX402 (internal)
 Agentic procurement engine inside SoftAgent.  
