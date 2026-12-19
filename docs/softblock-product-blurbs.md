@@ -44,6 +44,29 @@ Account operations, device approval, limits, and operational ledger.
 Not a production custodial WaaS, not a PG, and not a settlement ledger.  
 Can be used independently of SoftAgent or SoftPay.
 
+## SoftField
+Scenario-to-deployment workspace.  
+Models a situation, simulates it, and writes an adoption blueprint.  
+Includes offline entitlement / field redemption scenarios.  
+Composes other Soft* products via adapters. Does not copy their codebases.
+
+## SoftAsset
+Tokenized Asset / Securities Control Plane.  
+Handles instrument and ownership state.  
+Includes institutional ops UI (PIUM) and a proof layer.  
+Not a production regulated securities system. Pilot / sandbox oriented.
+
+## SoftPoint
+Programmable Credit Engine.  
+Tracks credit flows with ledger, receipts, policy, and audit.  
+Includes consumer dApp and operator console.  
+Independent product.
+
+## SoftArchive
+Sealed records and evidence package infrastructure.  
+Archives important records, seals them, and creates evidence packages for external verification.  
+Supports offline verification of customer-owned files without upload.
+
 ## Shared connection rules
 - Public API only
 - Public IDs only
