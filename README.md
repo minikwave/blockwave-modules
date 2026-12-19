@@ -31,14 +31,18 @@ Agentic procurement engine inside SoftAgent.
 Owns multi-source routing and Evidence Bundle.  
 Never signs or moves funds. Optional module. Not currently open-sourced.
 
+Related open pattern:
+- [agent-procurement-evidence](https://github.com/minikwave/agent-procurement-evidence)
+
 ## Independent open-source tools
 | Tool | Purpose |
 |------|---------|
 | [verification-core](https://github.com/minikwave/verification-core) | Deterministic PASSED / FAILED / NEEDS_ATTENTION |
 | [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) | On-chain x402 settlement verification |
 | [softagent-examples](https://github.com/minikwave/softagent-examples) | Standalone usage patterns |
-| payment-evidence-spec | Minimal evidence schema (planned) |
-| receipt-lab | Policy comparison test suite (planned) |
+| [payment-evidence-spec](https://github.com/minikwave/payment-evidence-spec) | Minimal evidence schema |
+| [agent-procurement-evidence](https://github.com/minikwave/agent-procurement-evidence) | Multi-source Evidence Bundle pattern |
+| receipt-lab | Policy comparison test suite (existing) |
 
 ## Shared principles
 - No hard dependency between open-source tools and Soft* core.
