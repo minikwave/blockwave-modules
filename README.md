@@ -5,6 +5,7 @@ Public overview of the Soft* product family and independent open-source tools.
 Agents decide. SoftPay executes. Open-source tools verify.
 
 **New here?** Start with [For Non-Developers](./docs/for-non-developers.md).  
+Want to try something now? See [Try these 3 things today](./docs/try-today.md).  
 Writing UI text or notes? See the [UX Writing Guide for Non-Developers](./docs/ux-writing-for-non-developers.md).
 
 ## Infrastructure
