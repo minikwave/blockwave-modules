@@ -78,6 +78,23 @@ Wallet and account infrastructure (sandbox/PoC stage).
 Account operations, device approval, and operational ledger.  
 Not a production custodial wallet or settlement system.
 
+## SoftField
+Scenario-to-deployment workspace.  
+Models situations, simulates them, and produces adoption blueprints.  
+Includes offline entitlement scenarios. Composes other Soft* products via adapters.
+
+## SoftAsset
+Tokenized asset / securities control plane.  
+Manages instrument and ownership state. Pilot / sandbox oriented.
+
+## SoftPoint
+Programmable credit engine.  
+Tracks credit flows with ledger, receipts, policy, and audit.
+
+## SoftArchive
+Sealed records and evidence package infrastructure.  
+Archives, seals, and packages records for external verification.
+
 ## FairX402 (internal)
 Agentic procurement engine inside SoftAgent.  
 Owns multi-source routing and Evidence Bundle.  
