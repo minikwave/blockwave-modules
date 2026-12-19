@@ -4,6 +4,9 @@
 Minimal schema for agent memory using pgvector on Aiven Postgres.
 
 ## softagent-timescale-pgvector.sql
-Run events as a TimescaleDB hypertable, with optional pgvector embedding for semantic search.
+Run events as a TimescaleDB hypertable, with optional pgvector embedding.
 
-Both examples are independent of SoftAgent core and follow Railway + Aiven only.
+## softagent-pg-cron.sql
+Scheduled cleanup of old run events and agent memory using pg_cron.
+
+All examples are independent of SoftAgent core and follow Railway + Aiven only.
