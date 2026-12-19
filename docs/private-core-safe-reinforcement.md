@@ -125,11 +125,11 @@ They do not rewrite payment execution, approval authority, ledger SSOT, or money
 
 ## Concrete Next Additive Candidates (no core change)
 
-1. SoftAgent: short "Why this payment happened" narrative templates for console
-2. SoftPay: merchant recovery card copy for INDETERMINATE states
-3. SoftMint: IEUM case-study page that never calls itself SoftMint
-4. SoftRouter: sample RouteDecision JSON that includes alternatives and reason
-5. Cross-product: one-page "what each product owns" table for operators
+1. SoftAgent: short "Why this payment happened" narrative templates for console — **public templates ready** in [decisiontrace-narratives.md](./decisiontrace-narratives.md)
+2. SoftPay: merchant recovery card copy for INDETERMINATE states — **phrases ready** in [operator-one-pager.md](./operator-one-pager.md)
+3. SoftMint: IEUM case-study page that never calls itself SoftMint — already covered in blurbs and flow notes
+4. SoftRouter: sample RouteDecision JSON that includes alternatives and reason — can be added as a public example when needed
+5. Cross-product: one-page "what each product owns" table for operators — **ready** in [operator-one-pager.md](./operator-one-pager.md)
 
 ## What Is Never Safe Here
 
@@ -142,3 +142,4 @@ See also:
 - [softblock-p0-priorities.md](./softblock-p0-priorities.md)
 - [softblock-flow-notes.md](./softblock-flow-notes.md)
 - [softblock-product-blurbs.md](./softblock-product-blurbs.md)
+- [operator-one-pager.md](./operator-one-pager.md)
