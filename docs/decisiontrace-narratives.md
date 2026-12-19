@@ -1,26 +1,28 @@
-# Writing DecisionTrace Narratives
+# Writing Clear Decision Notes
 
-Narratives should be understandable by non-developers.
+When an agent finishes a task, it can leave a short note.  
+Write it so a non-developer can understand what happened.
 
 ## Good examples
 
-- "Payment of 0.005 USDC was confirmed on Base."
-- "The receipt amount did not match the approved amount."
-- "Waiting for a human to review this payment."
-- "Payment succeeded, but the service did not respond. Needs attention."
+- "Paid 0.005 USDC. The service confirmed it received the payment."
+- "Payment went through, but the service did not reply. Someone should check."
+- "The amount was different from what was approved. Payment stopped."
+- "Waiting for a person to approve this payment."
 
-## Avoid
+## Status words to use
 
-- Internal error codes without explanation
-- Long technical stack traces
-- Assuming the reader knows what "rcpt_" or "eip155" means
+| Status | What it means for a person |
+|--------|----------------------------|
+| PASSED | Everything checked out. |
+| FAILED | Something important did not match. Stopped. |
+| NEEDS_ATTENTION | Payment may have worked, but a person should look. |
 
-## Status + Narrative pairing
+## Tips
 
-| Status | Example narrative |
-|--------|-------------------|
-| PASSED | Payment confirmed and service delivered. |
-| FAILED | Payment amount did not match what was approved. |
-| NEEDS_ATTENTION | Payment went through, but we could not confirm the service responded. |
+- Say what happened in one or two sentences.
+- Mention the amount if it matters.
+- Avoid internal codes unless you also explain them.
+- If action is needed, say who should do what.
 
-Keep narratives short, specific, and actionable.
+See also the full [UX Writing Guide](./ux-writing-for-non-developers.md).
