@@ -18,4 +18,7 @@ Basic pgaudit setup for write/DDL auditing on SoftAgent-style tables.
 ## softagent-approval-budget.sql
 Approval and Budget table sketches. Amount stored as decimal-string.
 
+## softagent-run.sql
+Run table sketch with status, decision, and public evidence refs.
+
 All examples are independent of SoftAgent core and follow Railway + Aiven only.
