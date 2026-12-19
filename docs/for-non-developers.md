@@ -16,7 +16,8 @@
 
 ## What you can try today
 
-See the short list: [Try these 3 things today](./try-today.md).
+See the short list: [Try these 3 things today](./try-today.md).  
+Full checklist: [Real-Use Checklist](./real-use-checklist.md).
 
 No account or wallet is required.
 
