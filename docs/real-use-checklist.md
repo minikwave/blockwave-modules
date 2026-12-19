@@ -23,6 +23,7 @@ Sample values are only for testing the form. They will not confirm a real paymen
 - Short descriptions: [softblock-product-blurbs.md](./softblock-product-blurbs.md)
 - How they connect: [softblock-flow-notes.md](./softblock-flow-notes.md)
 - What is ready vs blocked: [softblock-p0-priorities.md](./softblock-p0-priorities.md)
+- What can be safely added in private cores: [private-core-safe-reinforcement.md](./private-core-safe-reinforcement.md)
 
 ## Key reminders
 
