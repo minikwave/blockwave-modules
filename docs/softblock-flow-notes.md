@@ -96,6 +96,57 @@ Intent → Plan → Policy → Approval
 - SoftAgent stores only public IDs and references. No shared databases with SoftPG or SoftPay.
 - Timeout or unreachable gateway is treated as unknown outcome, not automatic failure.
 
+## SoftPay — Payment Execution Lifecycle
+
+```text
+Approved Intent
+  → Prepare
+  → Authorize
+  → Execute / Submit
+  → Observe / Confirm
+  → Succeeded | Failed | Indeterminate
+  → Recover / Refund / Reconcile
+```
+
+- SoftPay is a multi-rail payment execution runtime.
+- It normalizes approved intents and executes them across fiat, PSP, wallet, and programmable rails.
+- Timeout is **Indeterminate**, not Failed. Status is looked up before any retry.
+- SoftPay does not own commerce orders (OnPay), agent decisions (SoftAgent), agent billing (SoftPG), wallet/signing (NEXPORT), or settlement evidence (SoftLedger).
+- Amount is decimal-string. External system IDs are references only.
+
+## NEXPORT — Wallet & Account Infrastructure
+
+```text
+Principal (Human / App / Agent)
+  → Wallet / Smart Account + Signer
+  → FundingIntent → Balance Account
+  → Session Key / Policy / Paymaster
+  → Transaction / UserOp
+  → Operational Ledger → Recovery
+```
+
+- NEXPORT is a wallet and account infrastructure platform (currently sandbox / PoC).
+- It handles account creation, signing, funding, balance, and operational ledger.
+- It does not decide what to buy (SoftAgent), authorize agent spend (SoftPG), process merchant payments (OnPay), or produce settlement proof (SoftLedger).
+- Can be used independently of SoftAgent or SoftPay.
+- Production custodial WaaS is not claimed yet.
+
+## Stamana — Reserve & Portion Allocation
+
+```text
+Reserve Inventory
+  → Explicit selected portion (never full inventory by default)
+  → Policy bound (may reduce, never silently increase)
+  → Paper plan / dry-run
+  → Evidence / reconciliation
+```
+
+- Stamana is a stablecoin reserve and treasury operations engine.
+- Only an explicitly selected, policy-bounded portion may be allocated. The rest stays idle.
+- Live fund movement defaults off.
+- Chaum is the institutional portal powered by Stamana.
+- Missing selection amount fails closed (does not default to full inventory).
+
 ## Shared Rules (across Soft*)
 
 - Public API, public IDs, signed webhooks, Idempotency-Key only.
@@ -103,6 +154,7 @@ Intent → Plan → Policy → Approval
 - Optional adapters, not hard dependencies.
 - Evidence is public references. Amount is decimal-string.
 - Payment success is not the same as task success.
+- Timeout / unknown outcome is not the same as failure.
 
 See also:
 - [softblock-product-blurbs.md](./softblock-product-blurbs.md)
