@@ -1,0 +1,21 @@
+# Try these 3 things today
+
+No account needed.
+
+## 1. Check a payment in your browser
+Go to [x402 Evidence Check](https://github.com/minikwave/x402-evidence-check).  
+Run it, open the page, and click **Try with sample values**.  
+You will see "Payment confirmed" or "Payment not confirmed".
+
+## 2. See the full story
+In [softagent-examples](https://github.com/minikwave/softagent-examples), open the `end-to-end-demo` folder and run:
+```bash
+node demo.mjs
+```
+You will see a short story from "agent wants to pay" to "receipt saved".
+
+## 3. Read how we write clear notes
+Open [Writing Clear Decision Notes](./decisiontrace-narratives.md).  
+It shows examples of notes that non-developers can understand.
+
+That's enough to see how agents, payments, and independent checks fit together.
