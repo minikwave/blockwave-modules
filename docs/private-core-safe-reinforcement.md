@@ -8,10 +8,11 @@ They do not rewrite payment execution, approval authority, ledger SSOT, or money
 ## SoftAgent
 
 **Safe to add**
-- More DecisionTrace narrative examples (plain language)
-- Console UX copy improvements on `/spend`, `/runs`, `/approvals` (no logic change)
+- More DecisionTrace narrative examples (plain language) in docs or console help
+- Console UX copy on `/spend`, `/runs`, `/approvals` that explains NEEDS_ATTENTION vs FAILED_SAFE
 - Additional standalone golden-path demos that stay peer-OFF
-- Public-facing notes that timeout = NEEDS_ATTENTION / unknownOutcome
+- Short operator notes: "quoted ≤ approvedMax", "plan hash rebinds on change", "timeout = do not cancel yet"
+- Public-facing one-pagers that match COMPETE positioning (control runtime, not smartest agent)
 
 **Do not touch**
 - Approval authority, plan hash, capture FSM, budget reservation
@@ -24,10 +25,11 @@ They do not rewrite payment execution, approval authority, ledger SSOT, or money
 ## SoftPay
 
 **Safe to add**
-- Merchant-facing recovery guidance (INDETERMINATE → lookup, never auto-retry)
-- Console execution inspector copy improvements
-- Additional fixture-based certification scenarios
+- Merchant-facing recovery cards: "Status is indeterminate — we will check the provider before any retry"
+- Console execution inspector tooltips (ownership, recover, reconcile)
+- Additional fixture-based certification scenarios (no live keys)
 - External verification examples that only use public receipt refs
+- Notes that Protocol ≠ Rail and that Soft* integration profiles stay optional
 
 **Do not touch**
 - PaymentExecution lifecycle, claimAttemptForProviderSubmit, recover logic
@@ -44,6 +46,7 @@ They do not rewrite payment execution, approval authority, ledger SSOT, or money
 - Operator-facing explanations that workflow completed ≠ money moved
 - EvidenceGraph lineage notes (derived only)
 - IEUM case-study pages that clearly say IEUM ≠ SoftMint
+- Settlement repair evidence explanations (append-only, never dispatches funds)
 
 **Do not touch**
 - MoneyOperation / Ledger / Settlement / Reserve SSOT
@@ -60,6 +63,7 @@ They do not rewrite payment execution, approval authority, ledger SSOT, or money
 - Journal / reconciliation example packs (CSV studio samples)
 - Proof bundle verification examples that stay chain-optional
 - Public notes: Event ≠ Ledger ≠ Proof ≠ Reconciled Truth
+- Execution-quality metadata examples (quote vs actual, latency) as optional fields
 
 **Do not touch**
 - Engine planes (ledger, evidence, recon)
@@ -68,9 +72,9 @@ They do not rewrite payment execution, approval authority, ledger SSOT, or money
 ## SoftRouter
 
 **Safe to add**
-- RouteDecision / ExecutionPlan example outputs
+- RouteDecision / ExecutionPlan example outputs (best + alternatives + reason)
 - Handoff envelope documentation for SoftPay / OnPay / NEXPORT
-- Notes that SoftRouter never broadcasts
+- Notes that SoftRouter never broadcasts and that single-rail cases often do not need it
 
 **Do not touch**
 - Scoring, constraints, revalidate logic
@@ -79,13 +83,36 @@ They do not rewrite payment execution, approval authority, ledger SSOT, or money
 ## NEXPORT
 
 **Safe to add**
-- Sandbox-stage honesty banners
+- Sandbox-stage honesty banners on landing and console
 - FundingIntent vs BalanceAccount explanation
 - Embed / SDK usage examples that stay in sandbox
+- Clear separation notes: wallet-level signing policy ≠ SoftPG commercial spend policy
 
 **Do not touch**
 - Custody modes, key backends, production WaaS claims
 - G1/G2/G3 gates
+
+## SoftPG
+
+**Safe to add**
+- OrderCandidate → ValidatedOrder → PaymentIntent flow diagrams and sample payloads
+- Notes that SoftPG does not decide "should we buy" with an LLM
+- Commerce path opt-in documentation (`commerce: true`)
+
+**Do not touch**
+- Internal Credit reservation logic
+- SoftAgent as optional caller
+
+## OnPay
+
+**Safe to add**
+- Merchant path diagrams (checkout → capture → settlement → recon)
+- Notes that SoftPay / SoftPG / SoftAgent are optional
+- UNKNOWN (timeout) guidance: do not auto-failover
+
+**Do not touch**
+- Provider adapter execution logic
+- Settlement and reconciliation ownership
 
 ## Shared Safe Pattern
 
@@ -94,6 +121,15 @@ They do not rewrite payment execution, approval authority, ledger SSOT, or money
 - UX copy and labels on existing consoles (no state machine change)
 - External open-source verifiers that only consume public refs (`rcpt_`, transaction hashes, proof IDs)
 - Railway + Aiven only. No GitHub Actions.
+- Non-developer language for any new operator-facing text
+
+## Concrete Next Additive Candidates (no core change)
+
+1. SoftAgent: short "Why this payment happened" narrative templates for console
+2. SoftPay: merchant recovery card copy for INDETERMINATE states
+3. SoftMint: IEUM case-study page that never calls itself SoftMint
+4. SoftRouter: sample RouteDecision JSON that includes alternatives and reason
+5. Cross-product: one-page "what each product owns" table for operators
 
 ## What Is Never Safe Here
 
