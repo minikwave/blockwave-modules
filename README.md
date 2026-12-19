@@ -21,7 +21,7 @@ Useful Aiven extensions and sketches:
 - timescaledb — see [examples/softagent-timescale-pgvector.sql](./examples/softagent-timescale-pgvector.sql)  
 - pg_cron — see [examples/softagent-pg-cron.sql](./examples/softagent-pg-cron.sql)  
 - pgaudit — see [examples/softagent-pgaudit.sql](./examples/softagent-pgaudit.sql)  
-- Approval / Budget — see [examples/softagent-approval-budget.sql](./examples/softagent-approval-budget.sql)  
+- Approval / Budget — see [examples/softagent-approval-budget.sql](./examples/softagent-approval-budget.sql) and [docs/softagent-approval-design.md](./docs/softagent-approval-design.md)  
 - Run — see [examples/softagent-run.sql](./examples/softagent-run.sql) and [docs/softagent-run-design.md](./docs/softagent-run-design.md)
 
 Related open-source:
