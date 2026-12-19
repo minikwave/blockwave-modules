@@ -47,6 +47,55 @@ Merchant → Payment Request → Hosted Checkout / Link / QR
   Merchant payments can complete with OnPay alone.
 - UNKNOWN (timeout, possible submission) does not automatically failover to another provider.
 
+## SoftLedger — Event → Journal → Proof → Reconciled Truth
+
+```text
+Financial Event
+  → Journal (double-entry, idempotent)
+  → Optional Proof Bundle
+  → Reconciliation (MATCHED / MISMATCH)
+  → Audit export
+```
+
+- SoftLedger is a programmable ledger, proof, and reconciliation engine/SDK.
+- Separate from PayChain settlement runtime. SoftLedger does not require PayChain.
+- Chain is optional (Proof Level). Ledger and reconciliation are required.
+- Event ≠ Ledger. Ledger ≠ Proof. Proof ≠ Reconciled Truth.
+- SoftLedger records and verifies. It does not execute payments or move funds.
+
+## SoftPG — Agentic Commerce Path
+
+```text
+Unstructured Intent
+  → OrderCandidate
+  → ValidatedOrder (price, capability, policy)
+  → PaymentIntent
+  → Internal Credit (or later ExecutionPort)
+  → Execute → Capture / Cancel → Receipt
+```
+
+- SoftPG structures agent actions into authorized, billable commerce events.
+- It does not decide "should we buy" with an LLM. It enforces structure, price, limits, and authorization.
+- SoftAgent is the primary caller but not required. SoftPG works independently.
+- Receipt is a public reference. SoftPG does not own SoftPay execution.
+
+## SoftAgent — Payment Adapter Boundary
+
+```text
+Intent → Plan → Policy → Approval
+  → Prepare (via PaymentGateway)
+  → Execute
+  → Verify
+  → Capture or Cancel
+  → DecisionTrace
+```
+
+- SoftAgent owns cognitive / decision execution. It does not own payments.
+- It uses a PaymentGateway abstraction. SoftPG is the primary paid-tool path.
+- SoftPay and OnPay are optional adapters.
+- SoftAgent stores only public IDs and references. No shared databases with SoftPG or SoftPay.
+- Timeout or unreachable gateway is treated as unknown outcome, not automatic failure.
+
 ## Shared Rules (across Soft*)
 
 - Public API, public IDs, signed webhooks, Idempotency-Key only.
