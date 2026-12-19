@@ -1,0 +1,54 @@
+# SoftBlock Product Blurbs (Public)
+
+Accurate short descriptions aligned with private product definitions.  
+These do not replace core implementations. Public tools remain independent.
+
+## SoftAgent
+Agentic Financial Execution Runtime.  
+Turns delegated intent into policy-controlled, verified actions and records a DecisionTrace.  
+Flow: Intent → Plan → Policy → Approval → Execute → Verify → DecisionTrace.  
+Not a wallet, payment processor, or settlement system. Soft* products are optional adapters.
+
+## SoftPG
+Agentic Commerce & Billing Gateway.  
+Turns agent actions into authorized, billable, auditable commerce events.  
+Structures orders, authorizes spend, and produces receipts.  
+Not a PG/PSP and not SoftPay. Connects via public API and public IDs only.
+
+## SoftPay
+Multi-Rail Payment Execution Runtime.  
+Takes an approved payment intent and executes, observes, recovers, refunds, and reconciles it.  
+Does not replace SoftPG (billing), SoftLedger (evidence), SoftRouter (routing), or OnPay (acceptance).
+
+## SoftMint
+Digital Money Operations Control Plane.  
+Handles issuance/redemption requests, reserve and collateral operations, approvals, and reconciliation.  
+Not an issuer, custodian, or settlement-finality oracle.  
+**IEUM is a separate collaboration / application case**, not SoftMint itself.
+
+## SoftLedger
+Programmable Ledger · Proof · Reconciliation Engine / SDK.  
+Turns payment, settlement, issuance, and agent-spend events into auditable journal state, verifiable proof, and reconcilable truth.  
+Separate from PayChain settlement runtime. SoftLedger does not require PayChain.  
+Chain-optional. Embeddable via SDK.
+
+## SoftRouter
+Financial Routing & Orchestration Engine.  
+Computes the optimal asset, chain, venue, conversion, and settlement path for a financial intent.  
+Produces a Route Decision and Execution Plan.  
+Does **not** broadcast or sign transactions. Execution is handed off to SoftPay, OnPay, NEXPORT, or another executor.
+
+## NEXPORT
+Wallet & Account Infrastructure (currently sandbox / PoC).  
+Account operations, device approval, limits, and operational ledger.  
+Not a production custodial WaaS, not a PG, and not a settlement ledger.  
+Can be used independently of SoftAgent or SoftPay.
+
+## Shared connection rules
+- Public API only
+- Public IDs only
+- Signed webhooks
+- Idempotency-Key
+- No shared databases
+
+See also: [softblock-hub-alignment.md](./softblock-hub-alignment.md)
