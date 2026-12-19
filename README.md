@@ -4,7 +4,7 @@ Public overview of the Soft* product family and independent open-source tools.
 
 ## Infrastructure
 Only **Railway** (apps / workers) and **Aiven** (managed data) are used.  
-See [INFRASTRUCTURE.md](./INFRASTRUCTURE.md) and [AIVEN.md](./AIVEN.md).
+See [INFRASTRUCTURE.md](./INFRASTRUCTURE.md), [AIVEN.md](./AIVEN.md), and [PGVECTOR.md](./PGVECTOR.md).
 
 ## SoftAgent
 Cognitive execution runtime for AI agents that act with money.  
@@ -16,7 +16,7 @@ TypeScript monorepo. Postgres (Aiven) for durable Approval / Run / Budget.
 Deployed on Railway.  
 Verification is a first-class layer (PASSED / FAILED / NEEDS_ATTENTION).  
 Amount is decimal-string. Evidence is public refs only.  
-Useful Aiven extensions: pgvector, timescaledb, pg_cron, pgaudit.
+Useful Aiven extensions: pgvector (see [PGVECTOR.md](./PGVECTOR.md)), timescaledb, pg_cron, pgaudit.
 
 Related open-source:
 - [verification-core](https://github.com/minikwave/verification-core)
