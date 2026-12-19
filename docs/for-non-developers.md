@@ -34,4 +34,8 @@ No account or wallet is required just to run the check.
 When an agent finishes, it can leave a short note explaining what happened.  
 See [decisiontrace-narratives.md](./decisiontrace-narratives.md) for examples of clear notes.
 
+## Writing clear text
+
+If you are adding labels, messages, or notes, follow the [UX Writing Guide for Non-Developers](./ux-writing-for-non-developers.md).
+
 Everything is designed so SoftPay executes and independent tools can verify.
