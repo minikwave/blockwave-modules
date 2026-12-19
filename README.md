@@ -6,7 +6,8 @@ Agents decide. SoftPay executes. Open-source tools verify.
 
 **New here?** Start with [For Non-Developers](./docs/for-non-developers.md).  
 Want to try something now? See [Try these 3 things today](./docs/try-today.md).  
-Writing UI text or notes? See the [UX Writing Guide for Non-Developers](./docs/ux-writing-for-non-developers.md).
+Writing UI text or notes? See the [UX Writing Guide for Non-Developers](./docs/ux-writing-for-non-developers.md).  
+Aligning with BWL Hub SoftBlock? See [softblock-hub-alignment.md](./docs/softblock-hub-alignment.md).
 
 ## Infrastructure
 Only **Railway** (apps / workers) and **Aiven** (managed data) are used.  
@@ -56,7 +57,12 @@ Agentic credit gateway / seller-side billing (PaymentIntent).
 Optional adapter for SoftAgent.
 
 ## SoftLedger
-Receipt system of record. Asynchronous long-term proof. Optional.
+Distinct product for matching transaction and settlement records and tracing discrepancies.  
+Receipt system of record. Asynchronous long-term proof. Optional and independent of SoftPay execution.
+
+## SoftMint
+Distinct product for digital-money issuance requests, approvals, and reserve operations.  
+IEUM is a collaboration / application case, not SoftMint itself.
 
 ## FairX402 (internal)
 Agentic procurement engine inside SoftAgent.  
