@@ -4,7 +4,8 @@ This note prepares updates so BWL Hub SoftBlock section better matches actual pr
 Public minikwave repos are independent verification/examples only. They do not replace Soft* core.
 
 Detailed public blurbs: [softblock-product-blurbs.md](./softblock-product-blurbs.md).  
-High-level flow notes: [softblock-flow-notes.md](./softblock-flow-notes.md).
+High-level flow notes: [softblock-flow-notes.md](./softblock-flow-notes.md).  
+P0 priorities: [softblock-p0-priorities.md](./softblock-p0-priorities.md).
 
 ## Important Distinctions
 - **IEUM** is an application / collaboration case (with Danal Fintech / PayChain).  
@@ -60,5 +61,6 @@ Use the wording in [softblock-product-blurbs.md](./softblock-product-blurbs.md) 
 1. Keep product blurbs and flow notes accurate and boundary-clear.
 2. Explicitly note IEUM as case study, not product.
 3. Keep all public tools as optional, independent verifiers.
+4. Follow [softblock-p0-priorities.md](./softblock-p0-priorities.md) for what can be done without live credentials.
 
 See also: [softpay-receipt-patterns.md](./softpay-receipt-patterns.md)
