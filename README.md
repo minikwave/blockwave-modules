@@ -2,6 +2,8 @@
 
 Public overview of the Soft* product family and independent open-source tools.
 
+Agents decide. SoftPay executes. Open-source tools verify.
+
 ## Infrastructure
 Only **Railway** (apps / workers) and **Aiven** (managed data) are used.  
 See [INFRASTRUCTURE.md](./INFRASTRUCTURE.md), [AIVEN.md](./AIVEN.md), and [PGVECTOR.md](./PGVECTOR.md).
@@ -22,7 +24,8 @@ Useful Aiven extensions and sketches:
 - pg_cron — see [examples/softagent-pg-cron.sql](./examples/softagent-pg-cron.sql)  
 - pgaudit — see [examples/softagent-pgaudit.sql](./examples/softagent-pgaudit.sql)  
 - Approval / Budget — see [examples/softagent-approval-budget.sql](./examples/softagent-approval-budget.sql) and [docs/softagent-approval-design.md](./docs/softagent-approval-design.md)  
-- Run — see [examples/softagent-run.sql](./examples/softagent-run.sql) and [docs/softagent-run-design.md](./docs/softagent-run-design.md)
+- Run — see [examples/softagent-run.sql](./examples/softagent-run.sql) and [docs/softagent-run-design.md](./docs/softagent-run-design.md)  
+- DecisionTrace — see [docs/softagent-decisiontrace-design.md](./docs/softagent-decisiontrace-design.md)
 
 Related open-source:
 - [verification-core](https://github.com/minikwave/verification-core)
@@ -41,7 +44,7 @@ Typically hosted on Railway.
 Receipt connection patterns: see [docs/softpay-receipt-patterns.md](./docs/softpay-receipt-patterns.md) and [examples/softpay-receipt-connection.sql](./examples/softpay-receipt-connection.sql)
 
 Related open-source:
-- [x402-evidence-check](https://github.com/minikwave/x402-evidence-check)
+- [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) — includes a simple demo UI
 
 ## SoftPG
 Agentic credit gateway / seller-side billing (PaymentIntent).  
@@ -67,8 +70,8 @@ Related open pattern:
 | Tool | Purpose | Status |
 |------|---------|--------|
 | [verification-core](https://github.com/minikwave/verification-core) | Deterministic PASSED / FAILED / NEEDS_ATTENTION | Existing, mature |
-| [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) | On-chain x402 settlement verification | New |
-| [softagent-examples](https://github.com/minikwave/softagent-examples) | Standalone usage patterns | New |
+| [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) | On-chain x402 settlement verification + demo UI | New |
+| [softagent-examples](https://github.com/minikwave/softagent-examples) | Standalone usage patterns and demos | New |
 | [payment-evidence-spec](https://github.com/minikwave/payment-evidence-spec) | Minimal evidence schema | New |
 | [agent-procurement-evidence](https://github.com/minikwave/agent-procurement-evidence) | Multi-source Evidence Bundle pattern | New |
 | receipt-lab | Policy comparison test suite | Existing |
