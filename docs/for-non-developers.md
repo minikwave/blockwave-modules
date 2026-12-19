@@ -20,11 +20,19 @@ See the short list: [Try these 3 things today](./try-today.md).
 
 No account or wallet is required.
 
+## Practical next steps
+
+- Want to check a real payment? Use the [x402 Evidence Check demo](https://github.com/minikwave/x402-evidence-check). Paste a Base USDC transaction.
+- Want to see the full story without real money? Look at [softagent-examples](https://github.com/minikwave/softagent-examples).
+- Writing labels or messages? Follow the [UX Writing Guide](./ux-writing-for-non-developers.md).
+- Curious about product boundaries? See [softblock-product-blurbs.md](./softblock-product-blurbs.md) and [softblock-flow-notes.md](./softblock-flow-notes.md).
+
 ## Key ideas in plain language
 
 - **Receipt** — proof that a payment was attempted
 - **Confirmed** — the money actually moved on the blockchain
 - **Public reference** — a shareable ID (like `rcpt_...`) that others can use to verify without seeing private data
+- **Indeterminate** — we are not sure yet. Check the status before trying again. Do not treat it as a failure.
 
 ## Reading past decisions
 
