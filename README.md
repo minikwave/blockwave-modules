@@ -19,7 +19,8 @@ Amount is decimal-string. Evidence is public refs only.
 Useful Aiven extensions:  
 - pgvector — see [PGVECTOR.md](./PGVECTOR.md), [examples/softagent-pgvector.sql](./examples/softagent-pgvector.sql)  
 - timescaledb — see [examples/softagent-timescale-pgvector.sql](./examples/softagent-timescale-pgvector.sql)  
-- pg_cron, pgaudit
+- pg_cron — see [examples/softagent-pg-cron.sql](./examples/softagent-pg-cron.sql)  
+- pgaudit
 
 Related open-source:
 - [verification-core](https://github.com/minikwave/verification-core)
