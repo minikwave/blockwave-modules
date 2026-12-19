@@ -16,11 +16,12 @@ TypeScript monorepo. Postgres (Aiven) for durable Approval / Run / Budget.
 Deployed on Railway.  
 Verification is a first-class layer (PASSED / FAILED / NEEDS_ATTENTION).  
 Amount is decimal-string. Evidence is public refs only.  
-Useful Aiven extensions:  
+Useful Aiven extensions and sketches:  
 - pgvector — see [PGVECTOR.md](./PGVECTOR.md), [examples/softagent-pgvector.sql](./examples/softagent-pgvector.sql), [examples/softagent-decisiontrace-embedding.sql](./examples/softagent-decisiontrace-embedding.sql)  
 - timescaledb — see [examples/softagent-timescale-pgvector.sql](./examples/softagent-timescale-pgvector.sql)  
 - pg_cron — see [examples/softagent-pg-cron.sql](./examples/softagent-pg-cron.sql)  
-- pgaudit — see [examples/softagent-pgaudit.sql](./examples/softagent-pgaudit.sql)
+- pgaudit — see [examples/softagent-pgaudit.sql](./examples/softagent-pgaudit.sql)  
+- Approval / Budget — see [examples/softagent-approval-budget.sql](./examples/softagent-approval-budget.sql)
 
 Related open-source:
 - [verification-core](https://github.com/minikwave/verification-core)
