@@ -22,7 +22,7 @@ Useful Aiven extensions and sketches:
 - pg_cron — see [examples/softagent-pg-cron.sql](./examples/softagent-pg-cron.sql)  
 - pgaudit — see [examples/softagent-pgaudit.sql](./examples/softagent-pgaudit.sql)  
 - Approval / Budget — see [examples/softagent-approval-budget.sql](./examples/softagent-approval-budget.sql)  
-- Run — see [examples/softagent-run.sql](./examples/softagent-run.sql)
+- Run — see [examples/softagent-run.sql](./examples/softagent-run.sql) and [docs/softagent-run-design.md](./docs/softagent-run-design.md)
 
 Related open-source:
 - [verification-core](https://github.com/minikwave/verification-core)
