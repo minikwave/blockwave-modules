@@ -15,4 +15,7 @@ DecisionTrace table with optional pgvector embedding for semantic search on past
 ## softagent-pgaudit.sql
 Basic pgaudit setup for write/DDL auditing on SoftAgent-style tables.
 
+## softagent-approval-budget.sql
+Approval and Budget table sketches. Amount stored as decimal-string.
+
 All examples are independent of SoftAgent core and follow Railway + Aiven only.
