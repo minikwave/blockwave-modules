@@ -1,26 +1,20 @@
-# Soft* High-Level Overview
+# How it fits together
 
 ```mermaid
 graph TD
-  A[Intent] --> B[Plan]
-  B --> C[Policy]
-  C --> D[Approval]
-  D --> E[Execute via SoftPay]
-  E --> F[Verify]
-  F --> G[DecisionTrace]
-  G --> H[Recover if needed]
-
-  E -.->|rcpt_ public ref| F
-  F -.->|PASSED / FAILED| G
-
-  subgraph Open Source
-    V[verification-core]
-    X[x402-evidence-check]
-  end
-
-  F --> V
-  F --> X
+  A[Agent wants to pay] --> B[Gets approval if needed]
+  B --> C[SoftPay sends the money]
+  C --> D[Receipt is created]
+  D --> E[Anyone can check it]
+  E --> F[Clear result: confirmed or not]
 ```
 
-SoftAgent decides. SoftPay executes. Open-source tools verify externally.  
-All evidence is public refs only. Amount is string.
+**In plain language**
+
+- The agent decides what to do.
+- SoftPay actually sends the payment.
+- A receipt ID is saved.
+- Independent tools (like the x402 checker) let anyone verify the money moved.
+- The final note should be understandable by non-developers.
+
+See [For Non-Developers](./for-non-developers.md) and the [UX Writing Guide](./ux-writing-for-non-developers.md).
