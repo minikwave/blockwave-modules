@@ -4,6 +4,8 @@ Public overview of the Soft* product family and independent open-source tools.
 
 Agents decide. SoftPay executes. Open-source tools verify.
 
+**New here?** Start with [For Non-Developers](./docs/for-non-developers.md).
+
 ## Infrastructure
 Only **Railway** (apps / workers) and **Aiven** (managed data) are used.  
 See [INFRASTRUCTURE.md](./INFRASTRUCTURE.md), [AIVEN.md](./AIVEN.md), and [PGVECTOR.md](./PGVECTOR.md).
@@ -44,7 +46,7 @@ Typically hosted on Railway.
 Receipt connection patterns: see [docs/softpay-receipt-patterns.md](./docs/softpay-receipt-patterns.md) and [examples/softpay-receipt-connection.sql](./examples/softpay-receipt-connection.sql)
 
 Related open-source:
-- [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) — includes a simple demo UI
+- [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) — includes a simple demo UI for non-developers
 
 ## SoftPG
 Agentic credit gateway / seller-side billing (PaymentIntent).  
@@ -70,7 +72,7 @@ Related open pattern:
 | Tool | Purpose | Status |
 |------|---------|--------|
 | [verification-core](https://github.com/minikwave/verification-core) | Deterministic PASSED / FAILED / NEEDS_ATTENTION | Existing, mature |
-| [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) | On-chain x402 settlement verification + demo UI | New |
+| [x402-evidence-check](https://github.com/minikwave/x402-evidence-check) | On-chain settlement check + non-dev demo UI | New |
 | [softagent-examples](https://github.com/minikwave/softagent-examples) | Standalone usage patterns and demos | New |
 | [payment-evidence-spec](https://github.com/minikwave/payment-evidence-spec) | Minimal evidence schema | New |
 | [agent-procurement-evidence](https://github.com/minikwave/agent-procurement-evidence) | Multi-source Evidence Bundle pattern | New |
