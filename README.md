@@ -21,7 +21,8 @@ Useful Aiven extensions and sketches:
 - timescaledb — see [examples/softagent-timescale-pgvector.sql](./examples/softagent-timescale-pgvector.sql)  
 - pg_cron — see [examples/softagent-pg-cron.sql](./examples/softagent-pg-cron.sql)  
 - pgaudit — see [examples/softagent-pgaudit.sql](./examples/softagent-pgaudit.sql)  
-- Approval / Budget — see [examples/softagent-approval-budget.sql](./examples/softagent-approval-budget.sql)
+- Approval / Budget — see [examples/softagent-approval-budget.sql](./examples/softagent-approval-budget.sql)  
+- Run — see [examples/softagent-run.sql](./examples/softagent-run.sql)
 
 Related open-source:
 - [verification-core](https://github.com/minikwave/verification-core)
