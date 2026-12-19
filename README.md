@@ -2,13 +2,18 @@
 
 Public overview of the Soft* product family and independent open-source tools.
 
+## Infrastructure
+Only **Railway** (apps / workers) and **Aiven** (managed Postgres) are used.  
+See [INFRASTRUCTURE.md](./INFRASTRUCTURE.md).
+
 ## SoftAgent
 Cognitive execution runtime for AI agents that act with money.  
 Flow: Intent → Plan → Policy → Approval → Execute → Verify → DecisionTrace → Recover.  
 Soft* products are optional adapters. SoftAgent works standalone.
 
 **Technology notes**  
-TypeScript monorepo. Postgres for durable Approval / Run / Budget.  
+TypeScript monorepo. Postgres (Aiven) for durable Approval / Run / Budget.  
+Deployed on Railway.  
 Verification is a first-class layer (PASSED / FAILED / NEEDS_ATTENTION).  
 Amount is decimal-string. Evidence is public refs only.
 
@@ -24,7 +29,8 @@ Supports x402 and other rails.
 **Technology notes**  
 Handles actual settlement. SoftAgent never holds keys.  
 Receipt IDs typically start with `rcpt_`.  
-x402 exact / EIP-3009 patterns are supported via adapters.
+x402 exact / EIP-3009 patterns are supported via adapters.  
+Typically hosted on Railway.
 
 Related open-source:
 - [x402-evidence-check](https://github.com/minikwave/x402-evidence-check)
@@ -65,3 +71,4 @@ Related open pattern:
 - Amount is always a string (decimal-string).
 - Payment success ≠ task success.
 - SoftPay executes. SoftAgent decides. Open-source tools verify externally.
+- Infrastructure: Railway + Aiven only.
