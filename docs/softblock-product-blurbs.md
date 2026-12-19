@@ -99,6 +99,17 @@ Sovereign crypto intelligence workstation (government PoC/demo).
 Address search, risk signals, investigation graph, case workspace.  
 Not a production Chainalysis/TRM replacement at MVP stage.
 
+## OnPay
+Independent Payment Execution & Merchant Operations platform.  
+Connects checkout, payment execution, refunds, settlement, and reconciliation across providers.  
+Owns actual payment execution and merchant financial operations (ledger, settlement, reconciliation, payout).  
+SoftPay, SoftPG, and SoftAgent are optional; OnPay works standalone for merchant payments.
+
+## SoftAccess
+Agent Access & Spend surface (within SoftAgent ecosystem).  
+External-facing access and spend controls for agents.  
+Connects via public API. Does not replace SoftPay or SoftPG.
+
 ## Shared connection rules
 - Public API only
 - Public IDs only
