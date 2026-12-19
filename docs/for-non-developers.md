@@ -27,6 +27,7 @@ No account or wallet is required.
 - Want to see the full story without real money? Look at [softagent-examples](https://github.com/minikwave/softagent-examples).
 - Writing labels or messages? Follow the [UX Writing Guide](./ux-writing-for-non-developers.md).
 - Curious about product boundaries? See [softblock-product-blurbs.md](./softblock-product-blurbs.md) and [softblock-flow-notes.md](./softblock-flow-notes.md).
+- Operator quick reference: [operator-one-pager.md](./operator-one-pager.md).
 
 ## Key ideas in plain language
 
