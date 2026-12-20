@@ -24,7 +24,7 @@ Does not replace SoftPG (billing), SoftLedger (evidence), SoftRouter (routing), 
 Digital Money Operations Control Plane.  
 Handles issuance/redemption requests, reserve and collateral operations, approvals, and reconciliation.  
 Not an issuer, custodian, or settlement-finality oracle.  
-**IEUM is a separate collaboration / application case**, not SoftMint itself.
+[IEUM](ieum-softmint-case.md) is a collaboration case illustrating the SoftMint issuance and redemption workflow.
 
 ## SoftLedger
 Programmable Ledger · Proof · Reconciliation Engine / SDK.  

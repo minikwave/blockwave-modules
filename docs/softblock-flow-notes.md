@@ -14,9 +14,11 @@ These do not include implementation details or private code.
   Repair creates a new attempt; it does not mutate past immutable results.
 - EvidenceGraph may reference workflow steps but never replaces the ledger.
 
-**IEUM** remains a separate collaboration / application case that can consume SoftMint capabilities.
+[IEUM](ieum-softmint-case.md) illustrates the SoftMint workflow through a collaboration case.
 
 ## SoftRouter — Route Decision → Handoff
+
+[Compare two candidate routes and inspect a late response](operator-worked-examples.md).
 
 Pipeline (high level):
 

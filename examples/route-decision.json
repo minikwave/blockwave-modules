@@ -1,0 +1,27 @@
+{
+  "example": "synthetic",
+  "deadlineMinutes": 5,
+  "candidates": [
+    {
+      "id": "A",
+      "estimatedMinutes": 2,
+      "feeUnits": 2
+    },
+    {
+      "id": "B",
+      "estimatedMinutes": 8,
+      "feeUnits": 1
+    }
+  ],
+  "decision": {
+    "selected": "A",
+    "reason": "ONLY_ROUTE_WITHIN_DEADLINE",
+    "alternatives": [
+      {
+        "id": "B",
+        "reason": "EXCEEDS_DEADLINE"
+      }
+    ],
+    "requiresQuoteRevalidation": true
+  }
+}

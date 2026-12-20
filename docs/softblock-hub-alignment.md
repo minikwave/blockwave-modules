@@ -8,8 +8,7 @@ High-level flow notes: [softblock-flow-notes.md](./softblock-flow-notes.md).
 P0 priorities: [softblock-p0-priorities.md](./softblock-p0-priorities.md).
 
 ## Important Distinctions
-- **IEUM** is an application / collaboration case (with Danal Fintech / PayChain).  
-  It is **not** SoftMint.
+- [IEUM](ieum-softmint-case.md) is a collaboration case illustrating how the SoftMint workflow can be applied to issuance and redemption. Keep the case separate from the product listing.
 - **SoftMint** is a distinct product: digital-money operations control plane (issuance requests, reserve, approvals).
 - **SoftLedger** is a distinct product: programmable ledger, proof, and reconciliation engine. Separate from PayChain.
 - **SoftRouter** computes routes and execution plans but does not broadcast.
@@ -40,7 +39,7 @@ No dedicated public core repos exist for SoftMint, SoftRouter, SoftLedger, SoftP
 | SoftAgent | Has demo | Keep as orchestration |
 | SoftPG | Has demo | Keep as commerce/billing gateway |
 | NEXPORT | Listed, limited detail | Add short sandbox-stage description |
-| OnPay | Has related surface | Emphasize as independent merchant operations |
+| OnPay | Listed under Minimum Labs on the Hub | Independent merchant operations with optional SoftPay integration. A workflow reference does not change its catalog placement. |
 | Stamana, SoftAsset, SoftField, SoftArchive, SoftPoint, SoftFin | Have demos | Keep as listed; no public minikwave core repos |
 
 ## Suggested BWL Hub Text Adjustments (draft)
