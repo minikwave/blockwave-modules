@@ -13,7 +13,7 @@ Short reference for operators. No private code. Additive only.
 | Wallet, signing, account ops | NEXPORT | Sandbox stage. Does not decide what to buy. |
 | Record, prove, reconcile | SoftLedger | Event → Journal → Proof → Recon. Chain optional. |
 | Plan the best route | SoftRouter | RouteDecision + plan. Does not broadcast. |
-| Digital money ops (issuance, reserve) | SoftMint | Workflow orchestrates; money SSOT is separate. IEUM is a case, not SoftMint. |
+| Digital money ops (issuance, reserve) | SoftMint | Workflow orchestrates; money SSOT is separate. [IEUM](ieum-softmint-case.md) illustrates this workflow. |
 | Stablecoin reserve portion allocation | Stamana | Explicit selected portion only. Live movement off by default. |
 
 ## Shared rules
@@ -35,3 +35,6 @@ See also:
 - [softblock-product-blurbs.md](./softblock-product-blurbs.md)
 - [softblock-flow-notes.md](./softblock-flow-notes.md)
 - [private-core-safe-reinforcement.md](./private-core-safe-reinforcement.md)
+
+
+See the [worked route decision, late response and replay examples](operator-worked-examples.md).

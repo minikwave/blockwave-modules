@@ -9,6 +9,14 @@ Want to try something now? See [Try these 3 things today](./docs/try-today.md) o
 Writing UI text or notes? See the [UX Writing Guide for Non-Developers](./docs/ux-writing-for-non-developers.md).  
 Aligning with BWL Hub SoftBlock? See [softblock-hub-alignment.md](./docs/softblock-hub-alignment.md), [softblock-product-blurbs.md](./docs/softblock-product-blurbs.md), [softblock-flow-notes.md](./docs/softblock-flow-notes.md), [softblock-p0-priorities.md](./docs/softblock-p0-priorities.md), and [private-core-safe-reinforcement.md](./docs/private-core-safe-reinforcement.md).
 
+## Work through one synthetic example
+
+- [Why a route wins and what to do when payment status is unknown](docs/operator-worked-examples.md) includes a reproducible route decision and a merchant recovery checklist.
+- [IEUM as a SoftMint application case](docs/ieum-softmint-case.md) separates the workflow from approval, payout and settlement evidence.
+- [Nine operator roles](docs/operator-one-pager.md) maps decisions to the product responsible for them.
+
+Run `node --test examples/route-decision.test.mjs` from the repository root. The fixture is illustrative and offline. It contains no account data or payment instructions.
+
 ## Infrastructure
 Only **Railway** (apps / workers) and **Aiven** (managed data) are used.  
 See [INFRASTRUCTURE.md](./INFRASTRUCTURE.md), [AIVEN.md](./AIVEN.md), and [PGVECTOR.md](./PGVECTOR.md).
@@ -66,7 +74,7 @@ Separate from PayChain. Chain-optional. Independent of SoftPay execution.
 ## SoftMint
 Digital money operations control plane.  
 Issuance/redemption requests, reserve, collateral, approvals, and reconciliation.  
-IEUM is a collaboration / application case, not SoftMint itself.
+[IEUM](docs/ieum-softmint-case.md) illustrates an application of the SoftMint workflow in a collaboration.
 
 ## SoftRouter
 Financial routing engine.  
