@@ -17,7 +17,11 @@ Primary durable store for SoftAgent (Approval, Run, Budget, DecisionTrace).
 | pgcrypto | Encryption / hashing |
 | postgres_fdw | Cross-database queries |
 
-Install with `CREATE EXTENSION name CASCADE;` or via PG Studio.
+Check availability and permissions on the intended PostgreSQL service before enabling an extension. A listed extension is a candidate. Actual support depends on the selected service and configuration. Review dependencies and administrative settings separately.
+
+## Test before applying examples
+
+The [isolated verification suite](./qa/aiven/README.md) checks five sketches with synthetic data, scoped read access, failed migration rollback, nonempty restore and pgvector benchmarks. It does not connect to an Aiven project. Treat the scheduling, auditing and hypertable examples as separate administrative proposals. Do not batch-run the examples on a production database.
 
 ## Other Aiven services (optional expansion)
 - **Apache Kafka** — event streaming, outbox, RunEvent fan-out
